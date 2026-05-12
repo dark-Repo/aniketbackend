@@ -8,7 +8,9 @@ const app = express();
 
 // UPDATE: Allow your Netlify URL to access the API
 app.use(cors({
-    origin: ["http://localhost:5173", "https://your-netlify-app-name.netlify.app"]
+    origin: "https://aniket-kulkarni.netlify.app", // Your exact Netlify URL
+    methods: ["GET", "POST"],
+    credentials: true
 }));
 
 app.use(express.json());
